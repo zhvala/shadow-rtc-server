@@ -1,0 +1,46 @@
+server:
+  # 公网 IP 地址 (路由器外网 IP)
+  public_ip: ""
+
+  # UDP 监听端口
+  udp_port: 50000
+
+  # 是否使用单端口模式
+  single_port: true
+
+  # 多端口模式的端口范围 (single_port=false 时生效)
+  udp_port_min: 50000
+  udp_port_max: 50010
+
+upstream:
+  # 局域网内 OpenAI Compatible API 地址
+  url: "http://192.168.1.100:8080"
+
+  # 请求超时
+  timeout: 300s
+
+  # 最大重试次数
+  max_retries: 3
+
+connection:
+  # Token 有效期 (小时)
+  token_ttl: 720  # 30 天
+
+  # 心跳间隔
+  heartbeat_interval: 30s
+
+  # 连接超时
+  connection_timeout: 2m
+
+logging:
+  level: "info"
+  format: "json"
+
+
+
+
+# Modified at 2026-01-28T07:45:26.495537
+
+# Additional configuration added
+
+# Additional configuration added
