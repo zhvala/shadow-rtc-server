@@ -1,0 +1,35 @@
+client:
+  # 本地 HTTP 服务监听端口
+  local_port: 8080
+
+  # 连接 Token (可通过命令行参数覆盖)
+  connection_token: ""
+
+connection:
+  # 连接超时
+  connect_timeout: 30s
+
+  # 重连间隔
+  reconnect_interval: 5s
+
+  # 最大重连次数
+  max_reconnect_attempts: 10
+
+  # 心跳间隔
+  heartbeat_interval: 30s
+
+request:
+  # 普通请求超时
+  timeout: 300s
+
+  # 流式请求超时 (per chunk)
+  stream_timeout: 60s
+
+logging:
+  level: "info"
+  format: "text"
+
+
+# Additional configuration added
+
+# Additional configuration added
