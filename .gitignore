@@ -1,0 +1,52 @@
+# Binaries
+shadow-client
+shadow-server
+shadow-client-*
+shadow-server-*
+client
+server
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+dist/
+build/
+
+# Deploy binaries (keep config files)
+deploy/shadow-server
+
+# Environment files with secrets
+.env
+*.env
+!.env.example
+!*.env.example
+
+# Real config files (keep .example files)
+config.env
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Go
+*.test
+*.out
+coverage.txt
+coverage.html
+
+# Debug
+__debug_bin*
+*.log
+
+# Claude Code
+.claude/
