@@ -221,17 +221,3 @@ Server supports SNI configuration (`-sni` flag), originally intended to reduce p
 ## License
 
 MIT License
-
-# Additional configuration added
-
-# Modified at 2026-01-28T07:45:26.445417
-
-# Modified at 2026-01-28T07:45:26.470763
-
-# Additional configuration added
-
-
-
-# Modified at 2026-01-28T07:48:32.075117
-
-# Additional configuration added

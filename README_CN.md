@@ -221,21 +221,3 @@ Server 支持配置 SNI 参数（`-sni` 标志），原本希望通过设置知�
 ## License
 
 MIT License
-
-
-
-# Modified at 2026-01-28T07:42:41.387403
-
-# Additional configuration added
-
-# Modified at 2026-01-28T07:42:41.477400
-
-# Additional configuration added
-
-# Modified at 2026-01-28T07:45:26.532128
-
-# Modified at 2026-01-28T07:45:26.623974
-
-# Modified at 2026-01-28T07:45:26.644236
-
-# Modified at 2026-01-28T07:48:32.032672
